@@ -36,7 +36,7 @@ void int_na_napis(int liczba, char ciag[])
     }
 }
 
-int main(void) 
+int main() 
 {
     int liczba;
     char napis[20];
